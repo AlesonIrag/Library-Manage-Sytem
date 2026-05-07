@@ -2,11 +2,12 @@ import { Component, OnInit } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { RouterModule, Router, ActivatedRoute } from '@angular/router';
 import { AuthService } from '../services/auth.service';
+import { DynamicLogoComponent } from '../shared/components/dynamic-logo.component';
 
 @Component({
   selector: 'app-admin-login',
   standalone: true,
-  imports: [CommonModule, RouterModule],
+  imports: [CommonModule, RouterModule, DynamicLogoComponent],
   templateUrl: './admin-login.html',
   styleUrl: './admin-login.css'
 })

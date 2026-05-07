@@ -3,11 +3,12 @@ import { RouterModule, Router } from '@angular/router';
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { StudentAuthService } from '../services/student-auth.service';
+import { DynamicLogoComponent } from '../shared/components/dynamic-logo.component';
 
 @Component({
   selector: 'app-login',
   standalone: true,
-  imports: [RouterModule, CommonModule, FormsModule],
+  imports: [RouterModule, CommonModule, FormsModule, DynamicLogoComponent],
   templateUrl: './login.html',
   styleUrl: './login.css'
 })

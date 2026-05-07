@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Logo Test</title>
+</head>
+<body>
+    <h1>Direct Logo Test</h1>
+    <img src="http://localhost:3000/api/v1/uploads/system-assets/optimized-header-logo.png" 
+         alt="Logo" 
+         style="max-width: 200px;"
+         onload="console.log('Image loaded successfully')"
+         onerror="console.error('Image failed to load')">
+    
+    <script>
+        // Test fetch
+        fetch('http://localhost:3000/api/v1/uploads/system-assets/optimized-header-logo.png')
+            .then(response => {
+                console.log('Fetch response:', response.status, response.statusText);
+                return response.blob();
+            })
+            .then(blob => {
+                console.log('Blob size:', blob.size);
+            })
+            .catch(error => {
+                console.error('Fetch error:', error);
+            });
+    </script>
+</body>
+</html>
